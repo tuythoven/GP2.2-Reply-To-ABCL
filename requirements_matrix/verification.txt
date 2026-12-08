@@ -1,0 +1,17 @@
+============================= test session starts =============================
+platform win32 -- Python 3.13.15, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\TU\CS456-Mini-Group-Project-2.1\venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\TU\CS456-Mini-Group-Project-2.1
+plugins: anyio-4.15.1
+collecting ... collected 8 items
+
+test_requirements.py::test_sr01_authenticated_session_only_after_valid_credentials PASSED [ 12%]
+test_requirements.py::test_sr02_passwords_stored_as_salted_pbkdf2_hashes PASSED [ 25%]
+test_requirements.py::test_sr03_new_256bit_session_id_on_login_and_old_session_destroyed PASSED [ 37%]
+test_requirements.py::test_sr04_rejects_missing_invalid_or_expired_sessions PASSED [ 50%]
+test_requirements.py::test_sr05_logout_invalidates_session_immediately PASSED [ 62%]
+test_requirements.py::test_sr06_standard_user_can_view_only_own_record PASSED [ 75%]
+test_requirements.py::test_sr07_standard_user_updates_only_own_name_and_email PASSED [ 87%]
+test_requirements.py::test_sr08_only_administrators_modify_grades PASSED [100%]
+
+============================== 8 passed in 9.42s ==============================
