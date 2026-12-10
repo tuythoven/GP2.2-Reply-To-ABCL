@@ -1,54 +1,54 @@
-\## AB-02: Login Rate Limiting
+## AB-02: Login Rate Limiting
 
 
 
-\### Reproduction
+### Reproduction
 
-1\. Start the target application locally.
+1. Start the target application locally.
 
-2\. Open Chrome Developer Tools and select Network.
+2. Open Chrome Developer Tools and select Network.
 
-3\. Enable Preserve Log and filter by `login`.
+3. Enable Preserve Log and filter by `login`.
 
-4\. Submit ten incorrect login attempts using the provided student test account.
+4. Submit ten incorrect login attempts using the provided student test account.
 
-5\. Record the HTTP status codes and response times.
+5. Record the HTTP status codes and response times.
 
-6\. Log in using valid test credentials.
-
-
-
-\### Results
-
-\- Failed authentication attempts: 10
-
-\- HTTP 401 responses: 10
-
-\- HTTP 429 responses: 0
-
-\- Minimum response time: 557 ms
-
-\- Maximum response time: 579 ms
-
-\- Average response time: 569.5 ms
-
-\- Account lockout: Not observed
-
-\- Progressive throttling: Not observed
-
-\- Subsequent successful login: HTTP 302 (583 ms)
+6. Log in using valid test credentials.
 
 
 
-\### Verdict
+### Results
+
+- Failed authentication attempts: 10
+
+- HTTP 401 responses: 10
+
+- HTTP 429 responses: 0
+
+- Minimum response time: 557 ms
+
+- Maximum response time: 579 ms
+
+- Average response time: 569.5 ms
+
+- Account lockout: Not observed
+
+- Progressive throttling: Not observed
+
+- Subsequent successful login: HTTP 302 (583 ms)
+
+
+
+### Verdict
 
 No login rate limiting was observed within the tested threshold.
 
 
 
-\### Evidence
+### Evidence
 
-See \[AB02\_login\_attempts.png](evidence/AB02\_login\_attempts.png).
+See [AB02\_login\_attempts.png](https://github.com/tuythoven/GP2.2-Reply-To-ABCL/blob/main/architecture_breakers/evidence/AB02_login_attempts.png).
 
 
 
